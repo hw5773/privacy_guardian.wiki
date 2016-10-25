@@ -12,6 +12,8 @@ The mighty tool protects your privacy for android.
 # Client
 
 ## Client Protocol
+주소는 Slack 혹은 Trello를 확인해 주세요.
+
 * [[Payload]]
 * [[Update Data]]
 
