@@ -8,5 +8,6 @@ The mighty tool protects your privacy for android.
 Classes
 
 # [[HttpConnect]]
+HttpConnect 모듈은 어떤 것을 하는 모듈이다.
 # [[Analyzer]]
 # [[CacheMakder]]
