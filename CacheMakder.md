@@ -3,6 +3,7 @@
 
 # 컨스트럭터
 CacheMaker(String dateString, Context context)
+
 서버 최종 업데이트 시간 dateString과 context를 받는다. 그 후 fetchFromFile()을 수행하여 캐시를 작성한다.
 
 # 메서드
