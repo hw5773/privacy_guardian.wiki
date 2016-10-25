@@ -5,7 +5,7 @@ AsyncTask로 백그라운드에서 http로 통신하여 결과값을 string으�
 Context를 넘겨주면 ctx 변수에 저장합니다.
 
 # 메서드
-* doInBackGround(String... Params)
+* doInBackGround(String... Params)\\
 ** Argument
 Params[0]에 URL을 가지고 있습니다.
 
