@@ -1,7 +1,7 @@
 # 기능
 AsyncTask로 백그라운드에서 http로 통신하여 결과값을 string으로 반환합니다.
 
-# constructor
+# 컨스트럭터
 Context를 넘겨주면 ctx 변수에 저장합니다.
 
 # 메서드
