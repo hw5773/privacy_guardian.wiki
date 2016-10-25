@@ -7,5 +7,6 @@ The mighty tool protects your privacy for android.
 
 Classes
 
-[[HttpConnect]]
-[[Analyzer]]
+# [[HttpConnect]]
+# [[Analyzer]]
+# [[CacheMakder]]
