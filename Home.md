@@ -28,7 +28,7 @@ The mighty tool protects your privacy for android.
 Analyzer <- CacheMaker <- HttpConnect
 
 ## Client Classes
-[[Classes:템플릿]]를 사용하세요
+[[템플릿:Classes]]를 사용하세요
 ### [[HttpConnect]]
 HttpConnect 모듈은 어떤 것을 하는 모듈이다.
 ### [[Analyzer]]
